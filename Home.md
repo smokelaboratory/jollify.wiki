@@ -100,7 +100,8 @@ view.jollify(
         together(
             scaleX {
                 end = 1.2f
-            }, scaleY {
+            },
+            scaleY {
                 end = 1.2f
             }
         )
