@@ -83,6 +83,7 @@ view.jollify(
             end = 180f
         },
         translateX {
+            startDelay = 1000
             end = -180f
         },
         translateX {
@@ -134,6 +135,13 @@ view.jollify(
             override fun onAnimationStart(animation: Animator?) {}
         }
     })
+```
+
+### More control
+Use the returned animator object to have more control over entire animation
+
+```kotlin
+val animator = view.jollify(...)
 ```
 
 ## License
